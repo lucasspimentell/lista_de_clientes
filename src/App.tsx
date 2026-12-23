@@ -101,10 +101,10 @@ function App() {
 
 
   return (
-    <div className='bg-[#16171d]'>
+    <div className='bg-[#16171d] '>
       <main className=' flex flex-col pt-9 items-center  h-screen' >
-        <h1 className='text-[#f3f4f6] mb-4 font-bold text-2xl'>Meus clientes</h1>
-        <section className='w-full max-w-96 border border-[#101114] bg-[#2f303a80] shadow-2xl  shadow-black flex flex-col p-2 rounded-md'>
+        <h1 className='text-[#efc847] mb-4 font-bold text-2xl'>Meus clientes</h1>
+        <section className='w-11/12 max-w-96 border border-[#006602] bg-[#2f303a80] shadow-2xl  shadow-black flex flex-col p-2 rounded-md'>
 
           <div className='m-auto mb-5'>
 
