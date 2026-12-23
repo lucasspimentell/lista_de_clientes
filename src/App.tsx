@@ -92,10 +92,7 @@ function App() {
     setClientes(novaLista)
   }
 
-  function somar(id:number) {
-     
-  }
-
+ 
 
     
 
