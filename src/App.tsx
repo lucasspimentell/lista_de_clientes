@@ -104,14 +104,14 @@ function App() {
     <div className='bg-[#16171d] '>
       <main className=' flex flex-col pt-9 items-center  h-screen' >
         <h1 className='text-[#efc847] mb-4 font-bold text-2xl'>Meus clientes</h1>
-        <section className='w-11/12 max-w-96 border border-[#006602] bg-[#2f303a80] shadow-2xl  shadow-black flex flex-col p-2 rounded-md'>
+        <section className='w-11/12 max-w-96 border border-[#101410] bg-[#2f303a80] shadow-2xl  shadow-black flex flex-col p-2 rounded-md'>
 
           <div className='m-auto mb-5'>
 
             <form onSubmit={(e)=>{e.preventDefault(); adicionar() }}>
               <input type="text" className='w-3xs pl-2 rounded-l-lg p-1.5 bg-[#16171d] text-[#f3f4f6] outline-none' value={nome} onChange={(e)=>setNome(e.target.value)} placeholder='novo cliente'/>
 
-            <button type='submit' className='rounded-r-lg'><i className='bi bi-plus bg-[#C084FC26] text-[#C084FC80] border p-1.5 rounded-r-lg cursor-pointer'></i></button>
+            <button type='submit' className='rounded-r-lg'><i className='bi bi-plus bg-[#1e531f] text-[#55a630] border p-1.5 rounded-r-lg cursor-pointer'></i></button>
             </form>
 
           </div>
