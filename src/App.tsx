@@ -101,9 +101,9 @@ function App() {
 
 
   return (
-    <div className='bg-[#16171d] '>
-      <main className=' flex flex-col pt-9 items-center  h-screen' >
-        <h1 className='text-[#efc847] mb-4 font-bold text-2xl'>Meus clientes</h1>
+    <div className='bg-[#16171d]  min-h-screen'>
+      <main className=' flex flex-col pt-9 items-center min-h-screen' >
+        <h1 className='text-[#efc847] mb-4 font-bold text-2xl flex'> <img src="acai.png" alt="icone açai" className='w-7'/>Meus clientes</h1>
         <section className='w-11/12 max-w-96 border border-[#101410] bg-[#2f303a80] shadow-2xl  shadow-black flex flex-col p-2 rounded-md'>
 
           <div className='m-auto mb-5'>
